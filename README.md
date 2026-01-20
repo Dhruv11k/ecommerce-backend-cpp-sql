@@ -1,4 +1,4 @@
-# Ecommerce Backend System (C++ & SQL)
+# Ecommerce Backend System (SQL)
 
 A clean and modular ecommerce backend system implemented in C++ with a normalized SQL database schema.
 This project demonstrates backend logic, API-style handling, and database design fundamentals.
